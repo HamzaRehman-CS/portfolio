@@ -6,7 +6,7 @@
 
 <p>![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)</p>
 
-<p><a href="https://hamza-delta.vercel.app"><strong>Live Demo &rarr; hamza-delta.vercel.app</strong></a></p>
+<p><a href="https://hamza-rehman.vercel.app"><strong>Live Demo &rarr; hamza-delta.vercel.app</strong></a></p>
 
 <p>Built and maintained by <strong>Hamza Rehman</strong> (<a href="https://github.com/HamzaRehman-CS/portfolio">HamzaRehman-CS/portfolio</a>).</p>
 
@@ -68,5 +68,5 @@ Copy `.env.example` to your private environment file and configure `ADMIN_PASSWO
 ---
 
 <div align="center">
-  <sub>Built by <a href="https://github.com/HamzaRehman-CS">Hamza Rehman</a> · <a href="https://hamza-delta.vercel.app">Portfolio</a> · <a href="https://hamza-delta.vercel.app">Live Demo</a></sub>
+  <sub>Built by <a href="https://github.com/HamzaRehman-CS">Hamza Rehman</a> · <a href="https://hamza-rehman.vercel.app">Portfolio</a> · <a href="https://hamza-rehman.vercel.app">Live Demo</a></sub>
 </div>
